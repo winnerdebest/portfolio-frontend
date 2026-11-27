@@ -138,7 +138,7 @@ export default function RootLayout({
               ],
               "worksFor": {
                 "@type": "Organization",
-                "name": "Career On Track"
+                "name": "Metricoid"
               },
               "address": {
                 "@type": "PostalAddress",

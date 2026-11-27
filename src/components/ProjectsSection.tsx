@@ -16,10 +16,18 @@ export type Project = {
 
 const PROJECT_CONTEXT_LINES: Record<string, string> = {
   'quickcarts': 'Multi-tenant SaaS for Nigerian vendors, live on AWS with escrow payments and Claude AI integration.',
+  'quick-carts': 'Multi-tenant e-commerce SaaS built on Django REST, React, PostgreSQL & AWS with Flutterwave escrow — acquired Aug 2026 (siiqo.com).',
   'career-on-track': 'AI-powered career guidance platform, built and maintained as Full-Stack Developer, handling auth, CI/CD, and AI features.',
+  'careerontrack': 'AI-powered career guidance platform with LLM resume analysis, RBAC/JWT APIs, and 99%+ uptime on Next.js & Supabase.',
   'ani': 'Strategic AI agent built with FastAPI and Pyrogram, automated workflows with Supabase as the data layer.',
   'mindful-canva': 'Lightweight note-taking app, clean Next.js and Supabase implementation with a focus on UX simplicity.',
 };
+
+const normalizeImageUrl = (url: string | null) =>
+  url ? url.replace(/^http:\/\//i, 'https://') : null;
+
+const normalizeTechLabel = (tech: string) =>
+  tech.trim().toLowerCase() === 'tailiwind' ? 'Tailwind CSS' : tech;
 
 type ClientProjectsSectionProps = {
   endpoint?: string;
@@ -199,7 +207,7 @@ export default function ClientProjectsSection({
               {project.preview_image ? (
                 <div className="relative h-48 sm:h-56 overflow-hidden border-b border-white/[0.04] shrink-0">
                   <img
-                    src={project.preview_image}
+                    src={normalizeImageUrl(project.preview_image) || undefined}
                     alt={project.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   />
@@ -231,7 +239,7 @@ export default function ClientProjectsSection({
                       key={tech}
                       className="px-2 py-0.5 text-[10px] font-code font-semibold bg-white/[0.03] text-[#71717A] border border-white/[0.06] rounded-full tracking-wider uppercase"
                     >
-                      {tech}
+                      {normalizeTechLabel(tech)}
                     </span>
                   ))}
                   {project.technologies.length > 3 && (

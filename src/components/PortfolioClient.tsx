@@ -81,32 +81,39 @@ const DEFAULT_TESTIMONIALS = [
 
 const DEFAULT_EXPERIENCES = [
   {
-    company: 'Quickcarts',
-    role: 'Founder & Lead Developer',
-    duration: 'Present',
+    company: 'Metricoid',
+    role: 'Software Engineer',
+    duration: 'Jul 2026 - Present',
     current: true,
-    impact: 'Founder & Lead Developer at Quickcarts.'
+    impact: 'Building a Next.js superadmin portal, anti-corruption data layer, and automated Bitbucket CI/CD across a multi-repo setup.'
   },
   {
-    company: 'Rivers State ICT Department',
-    role: 'IT Support Specialist',
-    duration: '1 year',
+    company: 'QuickCarts (acquired, now siiqo.com)',
+    role: 'Founder & Full-Stack Engineer',
+    duration: 'Feb 2024 - Aug 2026',
     current: false,
-    impact: 'IT Support Specialist at Rivers State ICT Department.'
-  },
-  {
-    company: 'Serverlink',
-    role: 'Web Developer & IT Support',
-    duration: '6 months',
-    current: false,
-    impact: 'Web Developer & IT Support at Serverlink.'
+    impact: 'Built and exited a multi-tenant e-commerce SaaS on Django REST, React, PostgreSQL, Flutterwave escrow, and AWS.'
   },
   {
     company: 'Career On Track',
-    role: 'Full Stack Developer',
-    duration: 'Current',
-    current: true,
-    impact: 'Full Stack Developer at Career On Track.'
+    role: 'Full-Stack Developer',
+    duration: 'Oct 2025 - May 2026',
+    current: false,
+    impact: 'Architected LLM-powered resume analysis pipelines and RBAC/JWT APIs on Next.js and Supabase with 99%+ uptime.'
+  },
+  {
+    company: 'Serverlink',
+    role: 'Web Developer & Systems Engineer',
+    duration: 'Jan 2025 - Jul 2025',
+    current: false,
+    impact: 'Shipped an Inventory Management System (60% less manual overhead), a School Management System, and MailRu CRM.'
+  },
+  {
+    company: 'Rivers State ICT Department',
+    role: 'IT Support & Web Developer',
+    duration: '2022 - 2023',
+    current: false,
+    impact: 'Designed and launched the Rivers State Ministry of Agriculture portal and maintained ICT infrastructure.'
   },
 ];
 
